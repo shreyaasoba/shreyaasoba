@@ -9,7 +9,6 @@ Healthcare AI engineer. I build LLM systems that work on real clinical data: age
 
 ### Projects
 - [**PaperLens**](https://github.com/shreyaasoba/paperlens): AI research companion that explains papers through everyday analogies. Built for GDI Build Beyond 2026.
-- [**shreyaasoba.com**](https://shreyaasoba.com): portfolio and writing.
 
 ### Community
 - Peer reviewer: JMIR Medical Informatics, IEEE InterSYS 2026
